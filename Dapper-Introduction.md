@@ -5,6 +5,18 @@ Like [Dapper](https://github.com/StackExchange/dapper-dot-net),
 
 It can be used with or without Dapper and it's compatible with all others Dapper packages.
 
+### Example
+```csharp
+// MAP entity
+DapperPlusManager.Entity<Order>().Table("Orders").Key(x => x.ID).Identity(x => x.ID);
+
+// SAVE entity
+connection.BulkInsert(orders)
+          .AlsoInsert(order => order.Items);
+          .Include(order => order.ThenMerge(order => order.Invoice)
+                                 .AsloMerge(invoice => invoice.Items))
+          .AlsoMerge(order => order.shippingAddress);	
+```
 ## Mapper
 ```csharp
 DapperPlusManager.Entity<Order>().Table("Orders").Key(x => x.ID)
