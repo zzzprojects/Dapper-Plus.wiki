@@ -8,7 +8,7 @@ It can be used with or without Dapper and it's compatible with all others Dapper
 ### Example
 ```csharp
 // MAP entity
-DapperPlusManager.Entity<Order>().Table("Orders").Key(x => x.ID).Identity(x => x.ID);
+DapperPlusManager.Entity<Order>().Table("Orders").Identity(x => x.ID);
 
 // SAVE entity
 connection.BulkInsert(orders)
@@ -21,7 +21,6 @@ connection.BulkInsert(orders)
 Dapper Plus Mapper allow to map the conceptual model (Entity) with the storage model (Database) and configure option to perform Bulk Operations.
 ```csharp
 DapperPlusManager.Entity<Order>().Table("Orders")
-                                 .Key(x => x.ID)
                                  .Identity(x => x.ID)
                                  .BatchSize(200);
 ```
