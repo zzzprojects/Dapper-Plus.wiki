@@ -5,8 +5,6 @@ Like [Dapper](https://github.com/StackExchange/dapper-dot-net),
 
 It can be used with or without Dapper and it's compatible with all others Dapper pacakages.
 
-It provide helpers for Bulk Operations:
-
 ## Mapper
 ```csharp
 DapperPlusManager.Entity<Order>().Table("Orders").Key(x => x.ID)
