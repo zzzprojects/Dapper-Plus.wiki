@@ -50,9 +50,6 @@ connection.BulkInsert(orders, order => order.Items)
           .AsloInsert(invoice => invoice.Items);
 ```
 
-## Batch
-Execute & chains...
-
 ## Include
 Include allow to include bulk operations which will modify the current item only inside the include methods.
 ```csharp
