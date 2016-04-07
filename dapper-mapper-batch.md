@@ -1,64 +1,35 @@
-## Dapper - Then Bulk Merge
-The Dapper **ThenBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
+Dapper **Batch** method allow to configure batch options.
 
-The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an merge, update, merge or merge operation).
+| Name               | Description |
+| :----------------- | :-----------|
+| BatchDelayInterval | Sets the delay interval to wait between every batch (in milliseconds) |
+| BatchSize          | Sets the size of the batch. |
+| BatchTimeout       | Sets the batch timeout (in seconds). |
 
-## Dapper - Then Bulk Merge and One to One Relation
-The Dapper **ThenBulkMerge** method allow to merge related item with an one to one relation.
-
+## Dapper Batch Delay Interval
+Sets the delay interval to wait between every batch (in milliseconds)
 ### Example
-Merge an order and then merge the related invoice.
+Configure order to wait 1 second (1000 milliseconds) between every batch.
 ```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.order)
-          .ThenBulkMerge(order => order.Invoice)
+DapperPlusManager.Entity<Order>().BatchDelayInterval(1000);
+
+connection.BulkInsert(orders);
 ```
-
-Merge a list of orders and then merge the related invoice for every order.
-```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.orders)
-          .ThenBulkMerge(order => order.Invoice)
-```
-
-## Dapper - Then Bulk Merge and One to Many Relation
-The Dapper **ThenBulkMerge** method allow to merge related item with an one to many relation.
-
+## Dapper Batch Size
+Sets the size of the batch.
 ### Example
-Merge an order and then merge all related order items.
+Configure the entity order to save entities in batch of 500.
 ```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.order)
-          .ThenBulkMerge(order => order.Items)
+DapperPlusManager.Entity<Order>().BatchSize(500);
+
+connection.BulkInsert(orders);
 ```
-
-Merge a list of orders and then merge all related order items for every order.
-```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.orders);
-          .ThenBulkMerge(order => order.Items)
-```
-
-## Dapper - Then Bulk Merge Chaining
-The Dapper **ThenBulkMerge** method allow to chain multiple bulk operations method.
-
+## Dapper Batch Timeout
+Sets the batch timeout (in seconds).
 ### Example
-Merge an order and then merge all related order items. Merge an invoice and then merge all related invoice items.
+Configure the entity order to timeout after 3 minutes (180 seconds)
 ```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.order)
-          .ThenBulkMerge(order => order.Items)
-          .BulkMerge(invoiceTransaction)
-          .ThenBulkMerge(transaction => transaction.invoice)
-          .ThenBulkMerge(invoice => invoice.Items);
-```
+DapperPlusManager.Entity<Order>().BatchTimeout(180);
 
-Merge a list of orders and then merge all related order items for every order. Merge a list of invoices and then merge all related invoice items for every invoice.
-```csharp
-connection.BulkMerge(orderTransaction)
-          .ThenBulkMerge(transaction => transaction.orders)
-          .ThenBulkMerge(order => order.Items)
-          .BulkMerge(invoiceTransaction)
-          .ThenBulkMerge(transaction => transaction.invoices)
-          .ThenBulkMerge(invoice => invoice.Items);
+connection.BulkInsert(orders);
 ```
