@@ -3,7 +3,7 @@ Like [Dapper](https://github.com/StackExchange/dapper-dot-net),
 
 **Dapper Plus** is a [NuGet library](https://github.com/zzzprojects/Eval-SQL.NET-Private/wiki/dapper-introduction/_edit) that you can add to your project that will extend your `IDbConnection` interface with Bulk Operations (Insert, Update, Delete and Merge).
 
-It can be used with or without Dapper and it's compatible with all others Dapper pacakages.
+It can be used with or without Dapper and it's compatible with all others Dapper packages.
 
 ## Mapper
 ```csharp
