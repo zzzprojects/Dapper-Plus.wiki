@@ -26,15 +26,15 @@ DapperPlusManager.Entity<Order>().Table("Orders")
                                  .BatchSize(200);
 ```
 
-## Bulk Operations
-**Bulk Operations** allow to perform a bulk insert, update, delete or merge and include related child items.
+## Bulk Actions
+**Bulk Actions** allow to perform a bulk insert, update, delete or merge and include related child items.
 ```csharp
 connection.BulkInsert(orders, order => order.Items)
           .BulkInsert(invoices, invoice => invoice.Items)
           .BulkMerge(shippingAddresses);
 ```
-## Also Bulk Operations
-**Also Bulk Operations** allow to perform a bulk insert, update, delete or merge using the current items without modifying the current items.
+## Also Bulk Actions
+**Also Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items without modifying the current items.
 
 In this example, the current items is the orders.
 ```csharp
@@ -44,8 +44,8 @@ connection.BulkInsert(orders)
           .AlsoInsert(order => order.Invoice.Items)
           .AlsoMerge(order => order.shippingAddress);
 ```
-## Then Bulk Operations
-**Then Bulk Operations** allow to perform a bulk insert, update, delete or merge using the current items and modify the current item.
+## Then Bulk Actions
+**Then Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items and modify the current item.
 ```csharp
 connection.BulkInsert(orders, order => order.Items)
           .AlsoMerge(order => order.shippingAddress)
