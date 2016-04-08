@@ -1,4 +1,5 @@
-## Dapper - Bulk Update
+**_Library Under Contruction (Available at the end of April)_**
+
 The Dapper **BulkUpdate** method allow to **UPDATE** entities in a database table or a view.
 
 ## Dapper - Bulk Update Entity
