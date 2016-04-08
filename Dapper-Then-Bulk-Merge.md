@@ -1,4 +1,5 @@
-## Dapper - Then Bulk Merge
+**_Library Under Contruction (Available at the end of April)_**
+
 The Dapper **ThenBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
 
 The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an merge, update, merge or merge operation).
