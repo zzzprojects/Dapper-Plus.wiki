@@ -12,14 +12,14 @@ Merge an order and then merge the related invoice.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.order)
-          .ThenBulkMerge(order => order.Invoice)
+          .ThenBulkMerge(order => order.Invoice);
 ```
 
 Merge a list of orders and then merge the related invoice for every order.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.orders)
-          .ThenBulkMerge(order => order.Invoice)
+          .ThenBulkMerge(order => order.Invoice);
 ```
 
 ## Dapper - Then Bulk Merge and One to Many Relation
@@ -30,14 +30,14 @@ Merge an order and then merge all related order items.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.order)
-          .ThenBulkMerge(order => order.Items)
+          .ThenBulkMerge(order => order.Items);
 ```
 
 Merge a list of orders and then merge all related order items for every order.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.orders);
-          .ThenBulkMerge(order => order.Items)
+          .ThenBulkMerge(order => order.Items);
 ```
 
 ## Dapper - Then Bulk Merge Chaining
