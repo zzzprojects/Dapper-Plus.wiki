@@ -12,14 +12,14 @@ Update an order and then update the related invoice.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.order)
-          .ThenBulkUpdate(order => order.Invoice)
+          .ThenBulkUpdate(order => order.Invoice);
 ```
 
 Update a list of orders and then update the related invoice for every order.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.orders)
-          .ThenBulkUpdate(order => order.Invoice)
+          .ThenBulkUpdate(order => order.Invoice);
 ```
 
 ## Dapper - Then Bulk Update and One to Many Relation
@@ -30,14 +30,14 @@ Update an order and then update all related order items.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.order)
-          .ThenBulkUpdate(order => order.Items)
+          .ThenBulkUpdate(order => order.Items);
 ```
 
 Update a list of orders and then update all related order items for every order.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.orders);
-          .ThenBulkUpdate(order => order.Items)
+          .ThenBulkUpdate(order => order.Items);
 ```
 
 ## Dapper - Then Bulk Update Chaining
