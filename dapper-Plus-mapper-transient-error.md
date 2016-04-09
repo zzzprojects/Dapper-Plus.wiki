@@ -1,3 +1,5 @@
+**_Library Under Contruction (Available at the end of April)_**
+
 Dapper **transient** method allow to configure transient options.
 
 | Name          | Description |
