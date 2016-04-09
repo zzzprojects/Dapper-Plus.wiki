@@ -12,14 +12,14 @@ Insert an order and then insert the related invoice.
 ```csharp
 connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(transaction => transaction.order)
-          .ThenBulkInsert(order => order.Invoice)
+          .ThenBulkInsert(order => order.Invoice);
 ```
 
 Insert a list of orders and then insert the related invoice for every order.
 ```csharp
 connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(transaction => transaction.orders)
-          .ThenBulkInsert(order => order.Invoice)
+          .ThenBulkInsert(order => order.Invoice);
 ```
 
 ## Dapper - Then Bulk Insert and One to Many Relation
@@ -30,14 +30,14 @@ Insert an order and then insert all related order items.
 ```csharp
 connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(transaction => transaction.order)
-          .ThenBulkInsert(order => order.Items)
+          .ThenBulkInsert(order => order.Items);
 ```
 
 Insert a list of orders and then insert all related order items for every order.
 ```csharp
 connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(transaction => transaction.orders);
-          .ThenBulkInsert(order => order.Items)
+          .ThenBulkInsert(order => order.Items);
 ```
 
 ## Dapper - Then Bulk Insert Chaining
