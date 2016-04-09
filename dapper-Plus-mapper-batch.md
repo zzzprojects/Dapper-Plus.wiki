@@ -1,3 +1,5 @@
+**_Library Under Contruction (Available at the end of April)_**
+
 Dapper **Batch** method allow to configure batch options.
 
 | Name               | Description |
