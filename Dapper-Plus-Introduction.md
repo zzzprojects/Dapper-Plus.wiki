@@ -1,3 +1,5 @@
+**_Library Under Contruction (Available at the end of April)_**
+
 Like [Dapper](https://github.com/StackExchange/dapper-dot-net), 
 
 **Dapper Plus** is a NuGet library (ADD LINK) that you can add to your project that will extend your `IDbConnection` interface with high efficient Bulk Operations (Insert, Update, Delete and Merge).
