@@ -12,14 +12,14 @@ Delete an order and then delete the related invoice.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.order)
-          .ThenBulkDelete(order => order.Invoice)
+          .ThenBulkDelete(order => order.Invoice);
 ```
 
 Delete a list of orders and then delete the related invoice for every order.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.orders)
-          .ThenBulkDelete(order => order.Invoice)
+          .ThenBulkDelete(order => order.Invoice);
 ```
 
 ## Dapper - Then Bulk Delete and One to Many Relation
@@ -30,14 +30,14 @@ Delete an order and then delete all related order items.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.order)
-          .ThenBulkDelete(order => order.Items)
+          .ThenBulkDelete(order => order.Items);
 ```
 
 Delete a list of orders and then delete all related order items for every order.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.orders);
-          .ThenBulkDelete(order => order.Items)
+          .ThenBulkDelete(order => order.Items);
 ```
 
 ## Dapper - Then Bulk Delete Chaining
