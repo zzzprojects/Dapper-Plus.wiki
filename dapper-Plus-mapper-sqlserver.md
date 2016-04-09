@@ -1,3 +1,5 @@
+**_Library Under Contruction (Available at the end of April)_**
+
 Dapper **SqlServer** method allow to configure SqlServer options.
 
 | Name               | Description |
