@@ -63,6 +63,7 @@ connection.BulkInsert(orders)
           .AlsoMerge(order => order.shippingAddress);		
 ```
 ## DB Provider Supported
+All major database provider are supported or under development.
 - SQL Server 2008+
 - SQL Azure
 - SQL Compact
