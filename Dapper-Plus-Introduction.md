@@ -43,7 +43,8 @@ connection.BulkInsert(orders)
           .AlsoInsert(order => order.Invoice.Items);
 ```
 ### Then Bulk Actions
-**Then Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items and modify the current item.
+**Then Bulk Actions** allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
+
 ```csharp
 connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items)
@@ -52,7 +53,7 @@ connection.BulkInsert(orders)
 ```
 
 ### Include
-Include allow to include bulk operations which will modify the current item only inside the include methods.
+Include allow to include bulk action which will modify the current item only inside the include methods.
 ```csharp
 connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items);
