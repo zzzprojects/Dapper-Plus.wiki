@@ -16,7 +16,7 @@ connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items);
           .Include(order => order.ThenMerge(order => order.Invoice)
                                  .AsloMerge(invoice => invoice.Items))
-          .AlsoMerge(order => order.shippingAddress);	
+          .AlsoMerge(order => order.ShippingAddress);	
 ```
 ## Mapper
 Dapper Plus Mapper allow to map the conceptual model (Entity) with the storage model (Database) and configure option to perform Bulk Operations.
