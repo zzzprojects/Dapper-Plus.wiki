@@ -36,10 +36,9 @@ connection.BulkInsert(orders, order => order.Items)
 ### Also Bulk Actions
 **Also Bulk Actions** allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
 
-In this example, the current items is the orders.
 ```csharp
 connection.BulkInsert(orders)
-          .AlsoInsert(order => order => order.Items)
+          .AlsoInsert(order => order.Items)
           .AlsoInsert(order => order.Invoice)
           .AlsoInsert(order => order.Invoice.Items)
           .AlsoMerge(order => order.shippingAddress);
