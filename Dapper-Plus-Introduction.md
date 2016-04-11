@@ -57,8 +57,8 @@ Include allow to include bulk action which will modify the current item only ins
 ```csharp
 connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items);
-          .Include(order => order.ThenMerge(order => order.Invoice)
-                                 .AsloMerge(invoice => invoice.Items))
+          .Include(order => order.ThenInsert(order => order.Invoice)
+                                 .AsloInsert(invoice => invoice.Items))
           .AlsoMerge(order => order.shippingAddress);		
 ```
 ## DB Provider Supported
