@@ -8,10 +8,10 @@ It can be used with or without Dapper and it's compatible with all others Dapper
 
 ### Example
 ```csharp
-// MAP entity
+// CONFIGURE & MAP entity
 DapperPlusManager.Entity<Order>().Table("Orders").Identity(x => x.ID);
 
-// SAVE entity
+// CHAIN & SAVE entity
 connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items);
           .Include(order => order.ThenMerge(order => order.Invoice)
