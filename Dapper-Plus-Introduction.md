@@ -34,7 +34,7 @@ connection.BulkInsert(orders, order => order.Items)
           .BulkMerge(shippingAddresses);
 ```
 ### Also Bulk Actions
-**Also Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items without modifying the current items.
+**Also Bulk Actions** allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
 
 In this example, the current items is the orders.
 ```csharp
