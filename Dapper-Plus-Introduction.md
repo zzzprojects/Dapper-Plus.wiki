@@ -52,8 +52,8 @@ connection.BulkInsert(orders)
           .ThenInsert(invoice => invoice.Items);
 ```
 
-### Include
-Include allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
+### Include Actions
+**Include** tbd...
 
 ```csharp
 connection.BulkInsert(orders)
