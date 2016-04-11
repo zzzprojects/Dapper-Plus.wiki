@@ -45,7 +45,8 @@ connection.BulkInsert(orders)
 ### Then Bulk Actions
 **Then Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items and modify the current item.
 ```csharp
-connection.BulkInsert(orders, order => order.Items)
+connection.BulkInsert(orders)
+          .AlsoInsert(order => order.Items)
           .ThenInsert(order => order.Invoice)
           .ThenInsert(invoice => invoice.Items);
 ```
