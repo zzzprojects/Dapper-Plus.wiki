@@ -3,7 +3,7 @@
 The Dapper **BulkInsert** method allow to **INSERT** entities in a database table or a view.
 
 ## Dapper - Bulk Insert Entity
-The Dapper **BulkInsert** method allow to insert a single or many single entity of the same type.
+The Dapper **BulkInsert** method allow to insert a single or many entity of the same type.
 
 ### Example
 Insert a single order.
