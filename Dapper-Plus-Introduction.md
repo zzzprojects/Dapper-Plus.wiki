@@ -53,7 +53,8 @@ connection.BulkInsert(orders)
 ```
 
 ### Include
-Include allow to include bulk action which will modify the current item only inside the include methods.
+Include allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
+
 ```csharp
 connection.BulkInsert(orders)
           .AlsoInsert(order => order.Items);
