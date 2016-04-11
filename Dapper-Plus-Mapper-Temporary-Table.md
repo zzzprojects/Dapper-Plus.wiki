@@ -1,4 +1,4 @@
-**_Library Under Contruction (Available at the end of April)_**
+**_Library Under Construction (Available at the end of April)_**
 
 Dapper **Temporary Table** method allow to configure temporary table options.
 
