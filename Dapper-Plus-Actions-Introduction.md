@@ -1,4 +1,4 @@
-**_Library Under Contruction (Available at the end of April)_**
+**_Library Under Construction (Available at the end of April)_**
 
 ## Bulk Actions
 **Bulk Actions** allow to perform a bulk insert, update, delete or merge and include related child items.
