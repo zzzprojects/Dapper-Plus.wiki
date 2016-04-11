@@ -43,7 +43,7 @@ connection.BulkInsert(orders)
           .AlsoInsert(order => order.Invoice.Items);
 ```
 ### Then Bulk Actions
-**Then Bulk Actions** allow to perform bulk action with a lambda expression using entities from the last Bulk[Action] or ThenBulk[Action] used.
+**Then Bulk Actions** is similar to Also Bulk Actions but modify entities used for the next bulk action using a lambda expression.
 
 ```csharp
 connection.BulkInsert(orders)
