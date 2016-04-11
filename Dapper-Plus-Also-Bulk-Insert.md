@@ -1,4 +1,4 @@
-**_Library Under Contruction (Available at the end of April)_**
+**_Library Under Construction (Available at the end of April)_**
 
 The Dapper **BulkMerge** method allow to **MERGE** entities in a database table or a view.
 
