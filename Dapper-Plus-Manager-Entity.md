@@ -1,6 +1,8 @@
 **_Library Under Construction (Available at the end of April)_**
+Adds or updates the mapper associated with the type and mapping key.
 
 ## Entity
+Adds or updates the mapper associated with the type.
 
 ```csharp
 DapperPlusManager.Entity<Order>()
@@ -10,6 +12,8 @@ connection.BulkInsert(orders);
 ```
 
 ## Entity with Mapping Key
+Adds or updates the mapper associated with the type and mapping key.
+
 ```csharp
 DapperPlusManager.Entity<Order>("CustomKey")
                  .Table("CustomOrders");
