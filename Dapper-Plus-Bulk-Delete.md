@@ -1,89 +1,89 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **BulkUpdate** method allow to **UPDATE** entities in a database table or a view.
+The Dapper Plus **BulkDelete** method allow to **DELETE** entities in a database table or a view.
 
-## Dapper - Bulk Update Entity
-The Dapper **BulkUpdate** method allow to update a single or many single entity of the same type.
-
-### Example
-Update a single order.
-```csharp
-connection.BulkUpdate(order);
-```
-
-Update many single order.
-```csharp
-connection.BulkUpdate(order1, order2, order3);
-```
-
-## Dapper - Bulk Update IEnumerable&lt;TEntity&gt;
-The Dapper **BulkUpdate** method allow to update a single enumerable or many enumerable of entities of the same type.
+## Dapper Plus - Bulk Delete Entity
+The Dapper Plus **BulkDelete** method allow deleting a single or multiple entities of the same type.
 
 ### Example
-Update a list of orders.
+Delete a single order.
 ```csharp
-connection.BulkUpdate(orders);
+connection.BulkDelete(order);
 ```
 
-Update many list of orders.
+Delete multiple orders.
 ```csharp
-connection.BulkUpdate(orders1, orders2, orders3);
+connection.BulkDelete(order1, order2, order3);
 ```
 
-## Dapper - Bulk Update and One to One Relation
-The Dapper **BulkUpdate** method allow to update related item with an one to one relation.
+## Dapper Plus - Bulk Delete IEnumerable&lt;TEntity&gt;
+The Dapper Plus **BulkDelete** method allow deleting a single enumerable or multiple enumerable of entities of the same type.
 
 ### Example
-Update an order and update the related invoice.
+Delete a list of orders.
 ```csharp
-connection.BulkUpdate(order, order => order.Invoice);
+connection.BulkDelete(orders);
 ```
 
-Update a list of orders and update the related invoice for every order.
+Delete multiple list of orders.
 ```csharp
-connection.BulkUpdate(orders, order => order.Invoice);
+connection.BulkDelete(orders1, orders2, orders3);
 ```
 
-## Dapper - Bulk Update and One to Many Relation
-The Dapper **BulkUpdate** method allow to update related item with an one to many relation.
+## Dapper Plus - Bulk Delete with "One to One" Relation
+The Dapper Plus **BulkDelete** method allow deleting a related item with a "One to One" relation.
 
 ### Example
-Update an order and update all related order items.
+Delete an order and the related invoice.
 ```csharp
-connection.BulkUpdate(order, order => order.Items);
+connection.BulkDelete(order, order => order.Invoice);
 ```
 
-Update a list of orders and update all related order items for every order.
+Delete a list of orders and the related invoice to every order.
 ```csharp
-connection.BulkUpdate(orders, order => order.Items);
+connection.BulkDelete(orders, order => order.Invoice);
 ```
 
-## Dapper - Bulk Update and Mixed Relation
-The Dapper **BulkUpdate** method allow to update related item with any kind of relation.
+## Dapper Plus - Bulk Delete with "One to Many" Relation
+The Dapper Plus **BulkDelete** method allow deleting related items with a "One to Many" relation.
 
 ### Example
-Update an order, update all related order items and update the related invoice.
+Delete an order and all related items.
 ```csharp
-connection.BulkUpdate(order, order => order.Items, order => order.Invoice);
+connection.BulkDelete(order, order => order.Items);
 ```
 
-Update a list of orders, update all related order items and update the related invoice for every order.
+Delete a list of orders and all related items to every order.
 ```csharp
-connection.BulkUpdate(orders, order => order.Items, order => order.Invoice);
+connection.BulkDelete(orders, order => order.Items);
 ```
 
-## Dapper - Bulk Update Chaining
-The Dapper **BulkUpdate** method allow to chain multiple bulk operations method.
+## Dapper Plus - Bulk Delete with "Mixed" Relation
+The Dapper Plus **BulkDelete** method allow deleting related item(s) with any relation.
 
 ### Example
-Update an order and update all related order items. Update an invoice and update all related invoice items.
+Delete an order, all related items, and the related invoice.
 ```csharp
-connection.BulkUpdate(order, order => order.Items)
-          .BulkUpdate(invoice, invoice => invoice.Items);
+connection.BulkDelete(order, order => order.Items, order => order.Invoice);
 ```
 
-Update a list of orders and update all related order items for every order. Update a list of invoices and update all related invoice items for every invoice.
+Delete a list of orders, all related items to every order, and the related invoice to every order.
 ```csharp
-connection.BulkUpdate(orders, order => order.Items)
-          .BulkUpdate(invoices, invoice => invoice.Items);
+connection.BulkDelete(orders, order => order.Items, order => order.Invoice);
+```
+
+## Dapper Plus - Bulk Delete Chain Action
+The Dapper Plus **BulkDelete** method allow chaining multiple bulk action methods.
+
+### Example
+Delete an order and all related items. Delete an invoice and all related invoice items.
+```csharp
+connection.BulkDelete(order, order => order.Items)
+          .BulkDelete(invoice, invoice => invoice.Items);
+```
+
+Delete a list of orders and all related items to every order. Delete a list of invoices and all related items to every invoice.
+```csharp
+connection.BulkDelete(orders, order => order.Items)
+          .BulkDelete(invoices, invoice => invoice.Items);
 ```
