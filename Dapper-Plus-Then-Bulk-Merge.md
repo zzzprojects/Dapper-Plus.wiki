@@ -1,39 +1,39 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **ThenBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
+The Dapper Plus **ThenBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
 
-The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an merge, update, merge or merge operation).
+The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an insert, update, delete or merge operation).
 
-## Dapper - Then Bulk Merge and One to One Relation
-The Dapper **ThenBulkMerge** method allow to merge related item with an one to one relation.
+## Dapper - Then Bulk Merge with "One to One" Relation
+The Dapper Plus **ThenBulkMerge** method allow merging a related item with a "One to One" relation.
 
 ### Example
-Merge an order and then merge the related invoice.
+Merge an order and then the related invoice.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.order)
           .ThenBulkMerge(order => order.Invoice);
 ```
 
-Merge a list of orders and then merge the related invoice for every order.
+Merge a list of orders and then the related invoice to every order.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.orders)
           .ThenBulkMerge(order => order.Invoice);
 ```
 
-## Dapper - Then Bulk Merge and One to Many Relation
-The Dapper **ThenBulkMerge** method allow to merge related item with an one to many relation.
+## Dapper - Then Bulk Merge with "One to Many" Relation
+The Dapper Plus **ThenBulkMerge** method allow merging related items with a "One to Many" relation.
 
 ### Example
-Merge an order and then merge all related order items.
+Merge an order and then all related items.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.order)
           .ThenBulkMerge(order => order.Items);
 ```
 
-Merge a list of orders and then merge all related order items for every order.
+Merge a list of orders and then all related items to every order.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.orders);
@@ -41,10 +41,10 @@ connection.BulkMerge(orderTransaction)
 ```
 
 ## Dapper - Then Bulk Merge Chaining
-The Dapper **ThenBulkMerge** method allow to chain multiple bulk operations method.
+The Dapper Plus **ThenBulkMerge** method allow chaining multiple bulk action methods.
 
 ### Example
-Merge an order and then merge all related order items. Merge an invoice and then merge all related invoice items.
+Merge an order and then all related items. Merge an invoice and then all related items.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.order)
@@ -54,7 +54,7 @@ connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(invoice => invoice.Items);
 ```
 
-Merge a list of orders and then merge all related order items for every order. Merge a list of invoices and then merge all related invoice items for every invoice.
+Merge a list of orders and then all related items to every order. Merge a list of invoices and then all related items to every invoice.
 ```csharp
 connection.BulkMerge(orderTransaction)
           .ThenBulkMerge(transaction => transaction.orders)
