@@ -1,12 +1,15 @@
 **_Library Under Construction (Available at the end of April)_**
 
-Dapper **Map** method allow to configure map options.
+Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the storage model (Database).
 
-| Name   | Description |
-| :----- | :-----------|
-| Column | Sets the columns to input to the destination tables. |
-| Key    | Sets the key to use with the destination tables for update, delete and merge operations. |
-| Output | Sets the columns to output from the destination tables. |
+| Name     | Description |
+| :------- | :---------- |
+| Identity | Sets identity column which the database generates value. The value is retrieved and outputted in insert action |
+| Ignore   | Sets one or many columns to ignore. |
+| Key      | Sets the key or composite key to use for update, delete, and merge actions. |
+| Map      | Sets the columns to input to the destination tables. |
+| Output   | Sets the key to use with the destination tables for update, delete and merge operations. |
+| Table    | Sets the destination table name (including schema). |
 
 ## Dapper Column
 Sets the columns to input to the destination tables.
