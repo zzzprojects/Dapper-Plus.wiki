@@ -1,6 +1,6 @@
 **_Library Under Construction (Available at the end of April)_**
 
-Dapper **transient** method allow to configure transient options.
+Dapper Plus **Mapper** method allow configuring transient options.
 
 | Name          | Description |
 | :------------ | :-----------|
@@ -11,7 +11,7 @@ Dapper **transient** method allow to configure transient options.
 Set the number of retries when a transient error occurs.
 
 ### Example
-Configure the order entity to retry 3 times if a transient error occurs.
+Configure the order entity to retry three times if a transient error occurs.
 
 ```csharp
 DapperPlusManager.Entity<Order>().RetryCount(3);
@@ -23,7 +23,7 @@ connection.BulkInsert(orders);
 Set the interval to wait before performing a retry when a transient error occurs.
 
 ### Example
-Configure the order entity to wait 1 second (1000 milliseconds) before retrying if a transient error occurs.
+Configure the order entity to wait for 1 second (1000 milliseconds) before retrying if a transient error occurs.
 
 ```csharp
 DapperPlusManager.Entity<Order>().RetryCount(3).RetryInterval(1000);
