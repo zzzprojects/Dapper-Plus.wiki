@@ -30,7 +30,7 @@ Insert many list of orders.
 connection.BulkInsert(orders1, orders2, orders3);
 ```
 
-## Dapper Plus - Bulk Insert and One to One Relation
+## Dapper Plus - Bulk Insert with "One to One" Relation
 The Dapper **BulkInsert** method allow inserting related item with a "One to One" relation.
 
 ### Example
@@ -44,7 +44,7 @@ Insert a list of orders and insert the related invoice for every order.
 connection.BulkInsert(orders, order => order.Invoice);
 ```
 
-## Dapper Plus - Bulk Insert and One to Many Relation
+## Dapper Plus - Bulk Insert with "One to Many" Relation
 The Dapper **BulkInsert** method allow inserting a related item with a "One to Many" relation.
 
 ### Example
