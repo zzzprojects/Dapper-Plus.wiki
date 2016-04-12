@@ -72,7 +72,7 @@ Insert a list of orders, insert all order items, and the invoice related.
 connection.BulkInsert(orders, order => order.Items, order => order.Invoice);
 ```
 
-## Dapper Plus - Bulk Insert Chaining
+## Dapper Plus - Bulk Insert Chain Action
 The Dapper **BulkInsert** method chain multiple bulk operations method.
 
 ### Example
