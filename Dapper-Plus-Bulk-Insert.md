@@ -62,7 +62,7 @@ connection.BulkInsert(orders, order => order.Items);
 The Dapper **BulkInsert** method allow inserting related item(s) with any relation.
 
 ### Example
-Insert an order, all related order items, and the related invoice.
+Insert an order, all related items, and the related invoice.
 ```csharp
 connection.BulkInsert(order, order => order.Items, order => order.Invoice);
 ```
