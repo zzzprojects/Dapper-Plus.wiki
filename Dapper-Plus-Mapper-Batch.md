@@ -1,6 +1,6 @@
 **_Library Under Construction (Available at the end of April)_**
 
-Dapper **Batch** method allow to configure batch options.
+Dapper Plus **Mapper** allow configuring batch options.
 
 | Name               | Description |
 | :----------------- | :-----------|
@@ -10,8 +10,9 @@ Dapper **Batch** method allow to configure batch options.
 
 ## Dapper Batch Delay Interval
 Sets the delay interval to wait between every batch (in milliseconds)
+
 ### Example
-Configure order to wait 1 second (1000 milliseconds) between every batch.
+Configure order to wait for 1 second (1000 milliseconds) between every batch.
 ```csharp
 DapperPlusManager.Entity<Order>().BatchDelayInterval(1000);
 
@@ -19,6 +20,7 @@ connection.BulkInsert(orders);
 ```
 ## Dapper Batch Size
 Sets the size of the batch.
+
 ### Example
 Configure the entity order to save entities in batch of 500.
 ```csharp
@@ -28,6 +30,7 @@ connection.BulkInsert(orders);
 ```
 ## Dapper Batch Timeout
 Sets the batch timeout (in seconds).
+
 ### Example
 Configure the entity order to timeout after 3 minutes (180 seconds)
 ```csharp
