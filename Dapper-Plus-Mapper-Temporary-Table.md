@@ -25,6 +25,8 @@ DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableBatchByTable(5)
 DapperPlusManager.Entity<Order>().TemporaryTableBatchByTable(5);
 ```
 
+> By default, only one temporary table is used.
+
 ## TemporaryTableInsertBatchSize
 Sets the batch size for inserting in the temporary table.
 
@@ -40,6 +42,8 @@ DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableInsertBatchSize
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableInsertBatchSize(50000);
 ```
+
+> The default value is 100,000.
 
 ## TemporaryTableMinRecord
 Sets the minimum number of records before using the temporary table strategy.
@@ -57,6 +61,8 @@ DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableMinRecord(50);
 DapperPlusManager.Entity<Order>().TemporaryTableMinRecord(50);
 ```
 
+> The default value is 10.
+
 ## TemporaryTableSchemaName
 Sets the temporary table schema name to use.
 
@@ -72,6 +78,8 @@ DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableSchemaName("zzz
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableSchemaName("zzz");
 ```
+
+> The default schema name is "dbo". 
 
 ## Provider Supported
 - SQL Server
