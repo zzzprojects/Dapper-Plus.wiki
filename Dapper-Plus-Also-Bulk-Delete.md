@@ -1,62 +1,62 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **AlsoBulkDelete** method allow to **DELETE** entities in a database table or a view using a lambda expression.
+The Dapper Plus **AlsoBulkDelete** method allow to **DELETE** entities in a database table or a view using a lambda expression.
 
-The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an delete, delete, delete or merge operation).
+The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an insert, update, delete or merge operation).
 
-## Dapper - Also Bulk Delete and One to One Relation
-The Dapper **AlsoBulkDelete** method allow to delete related item with an one to one relation.
+## Dapper Plus - Also Bulk Delete with "One to One" Relation
+The Dapper Plus **AlsoBulkDelete** method allow deleting a related item with a "One to One" relation.
 
 ### Example
-Delete an order and also delete the related invoice.
+Delete an order and also the related invoice.
 ```csharp
 connection.BulkDelete(order)
           .AlsoBulkDelete(order => order.Invoice);
 ```
 
-Delete a list of orders and also delete the related invoice for every order.
+Delete a list of orders and also the related invoice to every order.
 ```csharp
 connection.BulkDelete(orders)
           .AlsoBulkDelete(order => order.Invoice);
 ```
 
-## Dapper - Also Bulk Delete and One to Many Relation
-The Dapper **AlsoBulkDelete** method allow to delete related item with an one to many relation.
+## Dapper Plus - Also Bulk Delete with "One to Many" Relation
+The Dapper Plus **AlsoBulkDelete** method allow deleting related items with a "One to Many" relation.
 
 ### Example
-Delete an order and also delete all related order items.
+Delete an order and also all related items.
 ```csharp
 connection.BulkDelete(order)
           .AlsoBulkDelete(order => order.Items);
 ```
 
-Delete a list of orders and also delete all related order items for every order.
+Delete a list of orders and also all related items to every order.
 ```csharp
 connection.BulkDelete(orders);
           .AlsoBulkDelete(order => order.Items);
 ```
 
 ## Dapper - Also Bulk Delete and Mixed Relation
-The Dapper **AlsoBulkDelete** method allow to delete related item with any kind of relation.
+The Dapper Plus **AlsoBulkDelete** method allow deleting related item(s) with any relation.
 
 ### Example
-Delete an order, also delete all related order items and also delete the related invoice.
+Delete an order, also all related items and also the related invoice.
 ```csharp
 connection.BulkDelete(order)
           .AlsoBulkDelete(order => order.Items, order => order.Invoice);
 ```
 
-Delete a list of orders, also delete all related order items and also delete the related invoice for every order.
+Delete a list of orders, also all related items to every order and also the related invoice to every order.
 ```csharp
 connection.BulkDelete(orders)
           .AlsoBulkDelete(order => order.Items, order => order.Invoice);
 ```
 
-## Dapper - Also Bulk Delete Chaining
-The Dapper **AlsoBulkDelete** method allow to chain multiple bulk operations method.
+## Dapper Plus - Also Bulk Delete Chain Action
+The Dapper Plus **AlsoBulkDelete** method allow chaining multiple bulk action methods.
 
 ### Example
-Delete an order and also delete all related order items. Delete an invoice and also delete all related invoice items.
+Delete an order and also all related items. Delete an invoice and also all related invoice items.
 ```csharp
 connection.BulkDelete(order)
           .AlsoBulkDelete(order => order.Items)
@@ -64,7 +64,7 @@ connection.BulkDelete(order)
           .AlsoBulkDelete(invoice => invoice.Items);
 ```
 
-Delete a list of orders and also delete all related order items for every order. Delete a list of invoices and also delete all related invoice items for every invoice.
+Delete a list of orders and also all related items to every order. Delete a list of invoices and also all related items to every invoice.
 ```csharp
 connection.BulkDelete(orders)
           .AlsoBulkDelete(order => order.Items)
