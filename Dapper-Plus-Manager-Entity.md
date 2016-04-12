@@ -18,6 +18,7 @@ connection.BulkInsert("CustomKey", orders);
 ```
 
 > We highly recommend using an enum value for the mapping key.
+
 ```csharp
 DapperPlusManager.Entity<Order>(MappingKey.CustomKey1.ToString())
                  .Table("CustomOrders");
