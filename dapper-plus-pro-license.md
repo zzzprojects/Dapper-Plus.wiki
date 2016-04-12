@@ -3,7 +3,7 @@
 ## Dapper Plus - PRO License
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
 
-Learn more about the **[PRO Version][pro_external]**
+Learn more about the **[PRO Version][pro_version]**
 
 ## Dapper Plus - Setup License
 Upon purchase completion, an email will be sent with your license key information.
