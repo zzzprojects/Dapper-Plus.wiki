@@ -2,7 +2,7 @@
 
 The Dapper **BulkInsert** method allow to **INSERT** entities in a database table or a view.
 
-## Dapper - Bulk Insert Entity
+## Dapper Plus - Bulk Insert Entity
 The Dapper **BulkInsert** method allow inserting a single or multiple entities of the same type.
 
 ### Example
@@ -16,7 +16,7 @@ Insert many single order.
 connection.BulkInsert(order1, order2, order3);
 ```
 
-## Dapper - Bulk Insert IEnumerable&lt;TEntity&gt;
+## Dapper Plus - Bulk Insert IEnumerable&lt;TEntity&gt;
 The Dapper **BulkInsert** method allow inserting a single enumerable or multiple enumerable of entities of the same type.
 
 ### Example
@@ -30,7 +30,7 @@ Insert many list of orders.
 connection.BulkInsert(orders1, orders2, orders3);
 ```
 
-## Dapper - Bulk Insert and One to One Relation
+## Dapper Plus - Bulk Insert and One to One Relation
 The Dapper **BulkInsert** method allow inserting related item with a "One to One" relation.
 
 ### Example
@@ -44,7 +44,7 @@ Insert a list of orders and insert the related invoice for every order.
 connection.BulkInsert(orders, order => order.Invoice);
 ```
 
-## Dapper - Bulk Insert and One to Many Relation
+## Dapper Plus - Bulk Insert and One to Many Relation
 The Dapper **BulkInsert** method allow inserting a related item with a "One to Many" relation.
 
 ### Example
@@ -58,7 +58,7 @@ Insert a list of orders and insert all order related items for every order.
 connection.BulkInsert(orders, order => order.Items);
 ```
 
-## Dapper - Bulk Insert and Mixed Relation
+## Dapper Plus - Bulk Insert and Mixed Relation
 The Dapper **BulkInsert** method allow inserting related item with any relation.
 
 ### Example
@@ -72,7 +72,7 @@ Insert a list of orders, insert all order related items and insert the related i
 connection.BulkInsert(orders, order => order.Items, order => order.Invoice);
 ```
 
-## Dapper - Bulk Insert Chaining
+## Dapper Plus - Bulk Insert Chaining
 The Dapper **BulkInsert** method allow chaining multiple bulk operations method.
 
 ### Example
