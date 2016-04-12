@@ -3,6 +3,7 @@
 The Dapper Plus **Include** method allow resolving issues with multiple "ThenBulk[Action]" method.
 
 ### Example
+Without include method (The invoice cannot be chained)
 ```csharp
 connection.BulkInsert(orders)
           .ThenInsert(order => order.Items)
@@ -11,7 +12,7 @@ connection.BulkInsert(orders)
           //.ThenInsert(orderItemMeta => ...);
 ```
 
-Using include method
+With include method
 ```csharp
 connection.BulkInsert(orders)
           .Include(x => x.ThenInsert(order => order.Items)
