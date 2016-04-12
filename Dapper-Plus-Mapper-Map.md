@@ -15,15 +15,10 @@ Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the stor
 Sets column(s) which the database generates value. The value is outputted from the destination table (insert and merge action).
 
 ### Example
-Configure the entity order to input the total price and total quantity property
-
+Identity column
 ```csharp
-orderMap = DapperPlusManager.Entity<Order>();
-orderMap
-DapperPlusManager.Entity<Order>().Column(order => new { order.TotalPrice, 
-                                                        order.TotalQuantity });
-
-connection.BulkInsert(orders);
+DapperPlusManager.Entity<Order>()
+                 .Identity(x => x.OrderID);
 ```
 
 ## Dapper Plus - Mapper - Ignore
