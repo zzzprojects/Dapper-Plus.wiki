@@ -58,14 +58,18 @@ DapperPlusManager.Entity<Order>()
 Sets column(s) to input to the destination table.
 
 ### Example
-Configure the entity order to input the total price and total quantity property
+Map with anonymous type
 
 ```csharp
 DapperPlusManager.Entity<Order>()
-                 .Column(order => new { order.TotalPrice, 
-                        order.TotalQuantity });
+                 .Map(order => new { qty = order.TotalQuantity, order.TotalPrice });
+```
 
-connection.BulkInsert(orders);
+Map with hardcoded string
+```csharp
+DapperPlusManager.Entity<Order>()
+                 .Map(order => order.TotalQuantity, "qty")
+				 .Map(order => order.TotalPrice, "TotalPrice");
 ```
 
 ## Dapper Plus - Mapper - Output
