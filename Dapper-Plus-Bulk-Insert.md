@@ -58,7 +58,7 @@ Insert a list of orders and insert all order items related.
 connection.BulkInsert(orders, order => order.Items);
 ```
 
-## Dapper Plus - Bulk Insert and Mixed Relation
+## Dapper Plus - Bulk Insert with "Mixed" Relation
 The Dapper **BulkInsert** method insert related item with any relation.
 
 ### Example
