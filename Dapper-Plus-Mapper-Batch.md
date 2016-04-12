@@ -29,18 +29,29 @@ Sets the size of the batch.
 
 ### Example
 Configure the entity order to save entities in batch of 500.
+
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.BatchSize(500);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().BatchSize(500);
-
-connection.BulkInsert(orders);
 ```
+
 ## Dapper Batch Timeout
 Sets the batch timeout (in seconds).
 
 ### Example
 Configure the entity order to timeout after 3 minutes (180 seconds)
+
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.BatchTimeout(180);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().BatchTimeout(180);
-
-connection.BulkInsert(orders);
 ```
