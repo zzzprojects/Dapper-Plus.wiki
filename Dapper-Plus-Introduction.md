@@ -53,14 +53,14 @@ connection.BulkInsert(orders)
 ```
 
 ### Include Actions
-**Include** tbd...
+The Dapper Plus Include method allow resolving issues with multiple "ThenBulk[Action]" method.
 
 ```csharp
 connection.BulkInsert(orders)
-          .AlsoInsert(order => order.Items);
-          .Include(order => order.ThenInsert(order => order.Invoice)
-                                 .AsloInsert(invoice => invoice.Items))
-          .AlsoMerge(order => order.shippingAddress);		
+          .Include(x => x.ThenInsert(order => order.Items)
+                         .ThenInsert(orderItem => orderItem.Metas))
+          .Include(x => x.ThenInsert(order => order.Invoice)
+                         .ThenInsert(Invoice => invoice.Items));   	
 ```
 ## DB Provider Supported
 All major database provider are supported or under development.
