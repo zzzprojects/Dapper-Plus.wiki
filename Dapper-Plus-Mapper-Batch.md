@@ -28,7 +28,7 @@ DapperPlusManager.Entity<Order>().BatchDelayInterval(1000);
 Sets the size of the batch.
 
 ### Example
-Configure the entity order to save entities in batch of 500.
+Configure the entity order to save entities in a batch of 500 records.
 
 **Default**
 ```csharp
