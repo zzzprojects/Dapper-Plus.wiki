@@ -72,6 +72,26 @@ DapperPlusManager.Entity<Order>()
 				 .Map(order => order.TotalPrice, "TotalPrice");
 ```
 
+Map with constant value
+```csharp
+DapperPlusManager.Entity<Order>()
+                 .Map(order => new { ConstantColumn1 = "zzz"})
+				 .Map(order => "projects", "ConstantColumn2");
+```
+
+Map with formula
+```csharp
+DapperPlusManager.Entity<Order>()
+                 .Map(order => new { AveragePrice1 = order.TotalPrice / order.TotalQuantity })
+				 .Map(order => "order.TotalPrice / order.TotalQuantity", "AveragePrice2");
+```
+
+```csharp
+DapperPlusManager.Entity<Order>()
+                 .Map(order => order.TotalQuantity, "qty")
+				 .Map(order => order.TotalPrice, "TotalPrice");
+```
+
 ## Dapper Plus - Mapper - Output
 Sets column(s) to output from the destination table (insert, update, and merge action).
 
