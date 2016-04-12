@@ -1,19 +1,19 @@
 **_Library Under Construction (Available at the end of April)_**
 
-## Free VS Pro
+## Dapper Plus - PRO License
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
 
 Learn more about the **[PRO Version][pro_external]**
 
-## Setup License
+## Dapper Plus - Setup License
 Upon purchase completion, an email will be sent with your license key information.
 ```csharp
-// using Z.EntityFramework.Plus; // Don't forget to include this.
+// using Z.Dapper.Plus; // Don't forget to include this.
 
 string licenseName = //... PRO license name
 string licenseKey = //... PRO license key
 
-EntityFrameworkPlusManager.AddLicense(licenseName, licenseKey);
+DapperPlusManager.AddLicense(licenseName, licenseKey);
 ```
 
 ## Recommendation
