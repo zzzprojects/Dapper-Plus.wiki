@@ -41,7 +41,7 @@ connection.BulkInsert(orderTransaction)
 ```
 
 ## Dapper - Then Bulk Insert Chaining
-The Dapper Plus **ThenBulkInsert** method allow chaining multiple bulk operations method.
+The Dapper Plus **ThenBulkInsert** method allow chaining multiple bulk action methods.
 
 ### Example
 Insert an order and then all related items. Insert an invoice and then all related items.
