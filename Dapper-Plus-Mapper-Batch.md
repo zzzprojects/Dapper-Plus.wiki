@@ -13,11 +13,17 @@ Sets the delay interval to wait between every batch (in milliseconds)
 
 ### Example
 Configure order to wait for 1 second (1000 milliseconds) between every batch.
+
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.BatchDelayInterval(1000);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().BatchDelayInterval(1000);
-
-connection.BulkInsert(orders);
 ```
+
 ## Dapper Batch Size
 Sets the size of the batch.
 
