@@ -67,7 +67,7 @@ Insert an order, all related order items, and the related invoice.
 connection.BulkInsert(order, order => order.Items, order => order.Invoice);
 ```
 
-Insert a list of orders, all related order items, and the related invoice.
+Insert a list of orders, all related order items to every order, and the related invoice to every order.
 ```csharp
 connection.BulkInsert(orders, order => order.Items, order => order.Invoice);
 ```
@@ -82,7 +82,7 @@ connection.BulkInsert(order, order => order.Items)
           .BulkInsert(invoice, invoice => invoice.Items);
 ```
 
-Insert a list of orders and all related order items. Insert a list of invoices and all related invoice items.
+Insert a list of orders and all related order items to every order. Insert a list of invoices and all related invoice items to every invoice.
 ```csharp
 connection.BulkInsert(orders, order => order.Items)
           .BulkInsert(invoices, invoice => invoice.Items);
