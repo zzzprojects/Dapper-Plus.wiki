@@ -1,39 +1,39 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **ThenBulkDelete** method allow to **DELETE** entities in a database table or a view using a lambda expression.
+The Dapper Plus **ThenBulkDelete** method allow to **DELETE** entities in a database table or a view using a lambda expression.
 
-The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an delete, update, delete or merge operation).
+The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an insert, update, delete or merge operation).
 
-## Dapper - Then Bulk Delete and One to One Relation
-The Dapper **ThenBulkDelete** method allow to delete related item with an one to one relation.
+## Dapper - Then Bulk Delete with "One to One" Relation
+The Dapper Plus **ThenBulkDelete** method allow deleting a related item with a "One to One" relation.
 
 ### Example
-Delete an order and then delete the related invoice.
+Delete an order and then the related invoice.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.order)
           .ThenBulkDelete(order => order.Invoice);
 ```
 
-Delete a list of orders and then delete the related invoice for every order.
+Delete a list of orders and then the related invoice to every order.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.orders)
           .ThenBulkDelete(order => order.Invoice);
 ```
 
-## Dapper - Then Bulk Delete and One to Many Relation
-The Dapper **ThenBulkDelete** method allow to delete related item with an one to many relation.
+## Dapper - Then Bulk Delete with "One to Many" Relation
+The Dapper Plus **ThenBulkDelete** method allow deleting related items with a "One to Many" relation.
 
 ### Example
-Delete an order and then delete all related order items.
+Delete an order and then all related items.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.order)
           .ThenBulkDelete(order => order.Items);
 ```
 
-Delete a list of orders and then delete all related order items for every order.
+Delete a list of orders and then all related items to every order.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.orders);
@@ -41,10 +41,10 @@ connection.BulkDelete(orderTransaction)
 ```
 
 ## Dapper - Then Bulk Delete Chaining
-The Dapper **ThenBulkDelete** method allow to chain multiple bulk operations method.
+The Dapper Plus **ThenBulkDelete** method allow chaining multiple bulk action methods.
 
 ### Example
-Delete an order and then delete all related order items. Delete an invoice and then delete all related invoice items.
+Delete an order and then all related items. Delete an invoice and then all related items.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.order)
@@ -54,7 +54,7 @@ connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(invoice => invoice.Items);
 ```
 
-Delete a list of orders and then delete all related order items for every order. Delete a list of invoices and then delete all related invoice items for every invoice.
+Delete a list of orders and then all related items to every order. Delete a list of invoices and then all related items to every invoice.
 ```csharp
 connection.BulkDelete(orderTransaction)
           .ThenBulkDelete(transaction => transaction.orders)
