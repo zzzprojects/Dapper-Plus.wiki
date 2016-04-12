@@ -1,4 +1,5 @@
 **_Library Under Construction (Available at the end of April)_**
+
 Adds or updates the mapper associated with the type and mapping key.
 
 ## Entity
