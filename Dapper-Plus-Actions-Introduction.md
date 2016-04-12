@@ -24,8 +24,6 @@ The lambda expression use the entity or the IEnumerable<TEntity> from the last B
 - [Aslo Bulk Delete](https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-also-bulk-delete)
 - [Aslo Bulk Merge](https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-also-bulk-merge)
 
-**Also Bulk Actions** allow to perform a bulk insert, update, delete or merge using the current items without modifying the current items.
-
 ### Example
 ```csharp
 connection.BulkInsert(orders)
