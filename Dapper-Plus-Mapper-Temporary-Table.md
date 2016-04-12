@@ -13,7 +13,7 @@ Dapper Plus **Mapper** allow configuring temporary table options.
 Sets the number of batches a temporary table can hold.
 
 ### Example
-Configure the entity order to create a temporary table every 5 batches.
+Configure the entity order to create a temporary table every five batches.
 
 **Default**
 ```csharp
