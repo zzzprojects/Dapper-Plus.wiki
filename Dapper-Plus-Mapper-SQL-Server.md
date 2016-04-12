@@ -11,12 +11,21 @@ Sets the SqlBulkCopyOptions to use if SqlBulkCopy is used to insert directly in 
 
 ### Example
 Configure the entity order to use CheckConstraint, FireTrigger and TableLock. 
+
+**Default**
+```csharp
+var options = SqlBulkCopyOptions.CheckConstraints |
+              SqlBulkCopyOptions.FireTriggers |
+              SqlBulkCopyOptions.TableLock;
+
+DapperPlusManager.MapperFactory = mapper => mapper.SqlBulkCopyOptions(options);
+```
+
+**Instance**
 ```csharp
 var options = SqlBulkCopyOptions.CheckConstraints |
               SqlBulkCopyOptions.FireTriggers |
               SqlBulkCopyOptions.TableLock;
 
 DapperPlusManager.Entity<Order>().SqlBulkCopyOptions(options);
-
-connection.BulkInsert(orders);
 ```
