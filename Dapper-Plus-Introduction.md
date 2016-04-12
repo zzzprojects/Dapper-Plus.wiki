@@ -19,7 +19,7 @@ connection.BulkInsert(orders)
           .AlsoMerge(order => order.ShippingAddress);	
 ```
 ## Mapper
-Dapper Plus Mapper allow to map the conceptual model (Entity) with the storage model (Database) and configure option to perform Bulk Actions.
+Dapper Plus Mapper allow to map the conceptual model (Entity) with the storage model (Database) and configure options to perform Bulk Actions.
 ```csharp
 DapperPlusManager.Entity<Order>().Table("Orders")
                                  .Identity(x => x.ID)
