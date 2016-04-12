@@ -1,9 +1,9 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **BulkMerge** method allow to **MERGE** entities in a database table or a view.
+The Dapper Plus **BulkMerge** method allow to **MERGE** entities in a database table or a view.
 
-## Dapper - Bulk Merge Entity
-The Dapper **BulkMerge** method allow to merge a single or many single entity of the same type.
+## Dapper Plus - Bulk Merge Entity
+The Dapper Plus **BulkMerge** method allow merging a single or multiple entities of the same type.
 
 ### Example
 Merge a single order.
@@ -11,13 +11,13 @@ Merge a single order.
 connection.BulkMerge(order);
 ```
 
-Merge many single order.
+Merge multiple orders.
 ```csharp
 connection.BulkMerge(order1, order2, order3);
 ```
 
-## Dapper - Bulk Merge IEnumerable&lt;TEntity&gt;
-The Dapper **BulkMerge** method allow to merge a single enumerable or many enumerable of entities of the same type.
+## Dapper Plus - Bulk Merge IEnumerable&lt;TEntity&gt;
+The Dapper Plus **BulkMerge** method allow merging a single enumerable or multiple enumerable of entities of the same type.
 
 ### Example
 Merge a list of orders.
@@ -25,64 +25,64 @@ Merge a list of orders.
 connection.BulkMerge(orders);
 ```
 
-Merge many list of orders.
+Merge multiple list of orders.
 ```csharp
 connection.BulkMerge(orders1, orders2, orders3);
 ```
 
-## Dapper - Bulk Merge and One to One Relation
-The Dapper **BulkMerge** method allow to merge related item with an one to one relation.
+## Dapper Plus - Bulk Merge with "One to One" Relation
+The Dapper Plus **BulkMerge** method allow merging a related item with a "One to One" relation.
 
 ### Example
-Merge an order and merge the related invoice.
+Merge an order and the related invoice.
 ```csharp
 connection.BulkMerge(order, order => order.Invoice);
 ```
 
-Merge a list of orders and merge the related invoice for every order.
+Merge a list of orders and the related invoice to every order.
 ```csharp
 connection.BulkMerge(orders, order => order.Invoice);
 ```
 
-## Dapper - Bulk Merge and One to Many Relation
-The Dapper **BulkMerge** method allow to merge related item with an one to many relation.
+## Dapper Plus - Bulk Merge with "One to Many" Relation
+The Dapper Plus **BulkMerge** method allow merging related items with a "One to Many" relation.
 
 ### Example
-Merge an order and merge all related order items.
+Merge an order and all related items.
 ```csharp
 connection.BulkMerge(order, order => order.Items);
 ```
 
-Merge a list of orders and merge all related order items for every order.
+Merge a list of orders and all related items to every order.
 ```csharp
 connection.BulkMerge(orders, order => order.Items);
 ```
 
-## Dapper - Bulk Merge and Mixed Relation
-The Dapper **BulkMerge** method allow to merge related item with any kind of relation.
+## Dapper Plus - Bulk Merge with "Mixed" Relation
+The Dapper Plus **BulkMerge** method allow merging related item(s) with any relation.
 
 ### Example
-Merge an order, merge all related order items and merge the related invoice.
+Merge an order, all related items, and the related invoice.
 ```csharp
 connection.BulkMerge(order, order => order.Items, order => order.Invoice);
 ```
 
-Merge a list of orders, merge all related order items and merge the related invoice for every order.
+Merge a list of orders, all related items to every order, and the related invoice to every order.
 ```csharp
 connection.BulkMerge(orders, order => order.Items, order => order.Invoice);
 ```
 
-## Dapper - Bulk Merge Chaining
-The Dapper **BulkMerge** method allow to chain multiple bulk operations method.
+## Dapper Plus - Bulk Merge Chain Action
+The Dapper Plus **BulkMerge** method allow chaining multiple bulk action methods.
 
 ### Example
-Merge an order and merge all related order items. Merge an invoice and merge all related invoice items.
+Merge an order and all related items. Merge an invoice and all related invoice items.
 ```csharp
 connection.BulkMerge(order, order => order.Items)
           .BulkMerge(invoice, invoice => invoice.Items);
 ```
 
-Merge a list of orders and merge all related order items for every order. Merge a list of invoices and merge all related invoice items for every invoice.
+Merge a list of orders and all related items to every order. Merge a list of invoices and all related items to every invoice.
 ```csharp
 connection.BulkMerge(orders, order => order.Items)
           .BulkMerge(invoices, invoice => invoice.Items);
