@@ -1,39 +1,39 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **ThenBulkUpdate** method allow to **UPDATE** entities in a database table or a view using a lambda expression.
+The Dapper Plus **ThenBulkUpdate** method allow to **UPDATE** entities in a database table or a view using a lambda expression.
 
-The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an update, update, delete or merge operation).
+The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an insert, update, delete or merge operation).
 
-## Dapper - Then Bulk Update and One to One Relation
-The Dapper **ThenBulkUpdate** method allow to update related item with an one to one relation.
+## Dapper - Then Bulk Update with "One to One" Relation
+The Dapper Plus **ThenBulkUpdate** method allow updating a related item with a "One to One" relation.
 
 ### Example
-Update an order and then update the related invoice.
+Update an order and then the related invoice.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.order)
           .ThenBulkUpdate(order => order.Invoice);
 ```
 
-Update a list of orders and then update the related invoice for every order.
+Update a list of orders and then the related invoice to every order.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.orders)
           .ThenBulkUpdate(order => order.Invoice);
 ```
 
-## Dapper - Then Bulk Update and One to Many Relation
-The Dapper **ThenBulkUpdate** method allow to update related item with an one to many relation.
+## Dapper - Then Bulk Update with "One to Many" Relation
+The Dapper Plus **ThenBulkUpdate** method allow updating related items with a "One to Many" relation.
 
 ### Example
-Update an order and then update all related order items.
+Update an order and then all related items.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.order)
           .ThenBulkUpdate(order => order.Items);
 ```
 
-Update a list of orders and then update all related order items for every order.
+Update a list of orders and then all related items to every order.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.orders);
@@ -41,10 +41,10 @@ connection.BulkUpdate(orderTransaction)
 ```
 
 ## Dapper - Then Bulk Update Chaining
-The Dapper **ThenBulkUpdate** method allow to chain multiple bulk operations method.
+The Dapper Plus **ThenBulkUpdate** method allow chaining multiple bulk action methods.
 
 ### Example
-Update an order and then update all related order items. Update an invoice and then update all related invoice items.
+Update an order and then all related items. Update an invoice and then all related items.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.order)
@@ -54,7 +54,7 @@ connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(invoice => invoice.Items);
 ```
 
-Update a list of orders and then update all related order items for every order. Update a list of invoices and then update all related invoice items for every invoice.
+Update a list of orders and then all related items to every order. Update a list of invoices and then all related items to every invoice.
 ```csharp
 connection.BulkUpdate(orderTransaction)
           .ThenBulkUpdate(transaction => transaction.orders)
