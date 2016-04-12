@@ -4,7 +4,7 @@ Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the stor
 
 | Name     | Description |
 | :------- | :---------- |
-| Identity | Sets identity column which the database generates value. The value is retrieved and outputted in insert action |
+| Identity | Sets column which the database generates value. The value is retrieved and outputted in insert and merge action |
 | Ignore   | Sets one or many columns to ignore. |
 | Key      | Sets the key or composite key to use for update, delete, and merge actions. |
 | Map      | Sets the columns to input to the destination tables. |
