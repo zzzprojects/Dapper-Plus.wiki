@@ -13,10 +13,14 @@ Set the number of retries when a transient error occurs.
 ### Example
 Configure the order entity to retry three times if a transient error occurs.
 
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.RetryCount(3);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().RetryCount(3);
-
-connection.BulkInsert(orders);
 ```
 
 ## RetryInterval
@@ -25,10 +29,14 @@ Set the interval to wait before performing a retry when a transient error occurs
 ### Example
 Configure the order entity to wait for 1 second (1000 milliseconds) before retrying if a transient error occurs.
 
+**Default**
 ```csharp
-DapperPlusManager.Entity<Order>().RetryCount(3).RetryInterval(1000);
+DapperPlusManager.MapperFactory = mapper => mapper.RetryInterval(1000);
+```
 
-connection.BulkInsert(orders);
+**Instance**
+```csharp
+DapperPlusManager.Entity<Order>().RetryInterval(1000);
 ```
 
 ## Provider Supported
