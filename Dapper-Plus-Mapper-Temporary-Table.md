@@ -15,10 +15,14 @@ Sets the number of batches a temporary table can hold.
 ### Example
 Configure the entity order to create a temporary table every 5 batches.
 
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableBatchByTable(5);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableBatchByTable(5);
-
-connection.BulkInsert(orders);
 ```
 
 ## TemporaryTableInsertBatchSize
@@ -27,10 +31,14 @@ Sets the batch size for inserting in the temporary table.
 ### Example
 Configure the entity order to insert in the temporary table in a batch of 50,000 entities.
 
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableInsertBatchSize(50000);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableInsertBatchSize(50000);
-
-connection.BulkInsert(orders);
 ```
 
 ## TemporaryTableMinRecord
@@ -39,10 +47,14 @@ Sets the minimum number of records for using the temporary table strategy.
 ### Example
 Configure the entity order to use the temporary table only when inserting 50 or more entities
 
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableMinRecord(50);
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableMinRecord(50);
-
-connection.BulkInsert(orders);
 ```
 
 ## TemporaryTableSchemaName
@@ -51,10 +63,14 @@ Sets the temporary table schema name to use.
 ### Example
 Configure the entity order to create the temporary table in the "zzz" schema.
 
+**Default**
+```csharp
+DapperPlusManager.MapperFactory = mapper => mapper.TemporaryTableSchemaName("zzz");
+```
+
+**Instance**
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableSchemaName("zzz");
-
-connection.BulkInsert(orders);
 ```
 
 ## Provider Supported
