@@ -1,19 +1,19 @@
 **_Library Under Construction (Available at the end of April)_**
 
-Dapper **Temporary Table** method allow to configure temporary table options.
+Dapper Plus **Mapper** allow configuring temporary table options.
 
 | Name                          | Description |
 | :---------------------------- | :-----------|
-| TemporaryTableBatchByTable    | Sets the number of batch a temporary table can hold. |
+| TemporaryTableBatchByTable    | Sets the number of batches a temporary table can hold. |
 | TemporaryTableInsertBatchSize | Sets the batch size for inserting in the temporary table. |
 | TemporaryTableMinRecord       | Sets the minimum number of records for using the temporary table strategy. |
 | TemporaryTableSchemaName      | Sets the temporary table schema name to use. |
 
 ## TemporaryTableBatchByTable
-Sets the number of batch a temporary table can hold.
+Sets the number of batches a temporary table can hold.
 
 ### Example
-Configure the entity order to create a temporary table every 5 batchs.
+Configure the entity order to create a temporary table every 5 batches.
 
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableBatchByTable(5);
@@ -25,7 +25,7 @@ connection.BulkInsert(orders);
 Sets the batch size for inserting in the temporary table.
 
 ### Example
-Configure the entity order to insert in the temporary table in batch of 50,000 entities.
+Configure the entity order to insert in the temporary table in a batch of 50,000 entities.
 
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableInsertBatchSize(50000);
@@ -37,7 +37,7 @@ connection.BulkInsert(orders);
 Sets the minimum number of records for using the temporary table strategy.
 
 ### Example
-Configure the entity order to use the temporary table only when insert 50 or more entities
+Configure the entity order to use the temporary table only when inserting 50 or more entities
 
 ```csharp
 DapperPlusManager.Entity<Order>().TemporaryTableMinRecord(50);
