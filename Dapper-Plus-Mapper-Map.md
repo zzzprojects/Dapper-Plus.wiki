@@ -9,7 +9,7 @@ Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the stor
 | Key      | Sets column(s) to use for Primary Key (update, delete, and merge action). |
 | Map      | Sets column(s) to input to the destination table. |
 | Output   | Sets column(s) to output from the destination table (insert, update, and merge action). |
-| Table    | Sets the destination table name (including schema). |
+| Table    | Sets the destination table or view name (including schema). |
 
 ## Dapper Plus - Mapper - Identity
 Sets column(s) which the database generates value. The value is outputted from the destination table (insert and merge action).
@@ -58,7 +58,7 @@ DapperPlusManager.Entity<Order>()
 Sets column(s) to input to the destination table.
 
 ### Example
-Map with anonymous type. Set the property name only if different from the database.
+Map with an anonymous type. Sets the property name only if different from the database.
 
 ```csharp
 DapperPlusManager.Entity<Order>()
@@ -109,7 +109,7 @@ DapperPlusManager.Entity<Order>()
 ```
 
 ## Dapper Plus - Mapper - Table
-Sets the destination table name (including schema).
+Sets the destination table or view name (including schema).
 
 ### Example
 By default, the name mapped is singular.
