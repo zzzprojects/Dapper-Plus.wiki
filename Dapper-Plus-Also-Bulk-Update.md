@@ -53,7 +53,7 @@ connection.BulkUpdate(orders)
 ```
 
 ## Dapper Plus - Also Bulk Update Chain Action
-The Dapper **AlsoBulkUpdate** method allow chaining multiple bulk action method.
+The Dapper **AlsoBulkUpdate** method allow chaining multiple bulk action methods.
 
 ### Example
 Update an order and also all related items. Update an invoice and also all related invoice items.
