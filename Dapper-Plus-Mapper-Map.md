@@ -82,8 +82,8 @@ DapperPlusManager.Entity<Order>()
 Map with formula
 ```csharp
 DapperPlusManager.Entity<Order>()
-                 .Map(order => new { AveragePrice1 = order.TotalPrice / order.TotalQuantity })
-				 .Map(order => "order.TotalPrice / order.TotalQuantity", "AveragePrice2");
+                 .Map(order => new { AvgPrice1 = order.TotalPrice / order.TotalQuantity })
+				 .Map(order => "order.TotalPrice / order.TotalQuantity", "AvgPrice2");
 ```
 
 ```csharp
