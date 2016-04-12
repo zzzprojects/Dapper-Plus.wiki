@@ -3,7 +3,7 @@
 The Dapper Plus **BulkInsert** method allow to **INSERT** entities in a database table or a view.
 
 ## Dapper Plus - Bulk Insert Entity
-The Dapper **BulkInsert** method allow inserting a single or multiple entities of the same type.
+The Dapper Plus **BulkInsert** method allow inserting a single or multiple entities of the same type.
 
 ### Example
 Insert a single order.
