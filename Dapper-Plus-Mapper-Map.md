@@ -75,8 +75,8 @@ DapperPlusManager.Entity<Order>()
 Map with constant value
 ```csharp
 DapperPlusManager.Entity<Order>()
-                 .Map(order => new { ConstantColumn1 = "zzz"})
-				 .Map(order => "projects", "ConstantColumn2");
+                 .Map(order => new { ConstantColumn1 = 1)
+				 .Map(order => 2, "ConstantColumn2");
 ```
 
 Map with formula
