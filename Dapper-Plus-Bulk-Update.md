@@ -1,9 +1,9 @@
 **_Library Under Construction (Available at the end of April)_**
 
-The Dapper **BulkUpdate** method allow to **UPDATE** entities in a database table or a view.
+The Dapper Plus **BulkUpdate** method allow to **UPDATE** entities in a database table or a view.
 
-## Dapper - Bulk Update Entity
-The Dapper **BulkUpdate** method allow to update a single or many single entity of the same type.
+## Dapper Plus - Bulk Update Entity
+The Dapper Plus **BulkUpdate** method allow updating a single or multiple entities of the same type.
 
 ### Example
 Update a single order.
@@ -11,13 +11,13 @@ Update a single order.
 connection.BulkUpdate(order);
 ```
 
-Update many single order.
+Update multiple orders.
 ```csharp
 connection.BulkUpdate(order1, order2, order3);
 ```
 
-## Dapper - Bulk Update IEnumerable&lt;TEntity&gt;
-The Dapper **BulkUpdate** method allow to update a single enumerable or many enumerable of entities of the same type.
+## Dapper Plus - Bulk Update IEnumerable&lt;TEntity&gt;
+The Dapper Plus **BulkUpdate** method allow updating a single enumerable or multiple enumerable of entities of the same type.
 
 ### Example
 Update a list of orders.
@@ -25,64 +25,64 @@ Update a list of orders.
 connection.BulkUpdate(orders);
 ```
 
-Update many list of orders.
+Update multiple list of orders.
 ```csharp
 connection.BulkUpdate(orders1, orders2, orders3);
 ```
 
-## Dapper - Bulk Update and One to One Relation
-The Dapper **BulkUpdate** method allow to update related item with an one to one relation.
+## Dapper Plus - Bulk Update with "One to One" Relation
+The Dapper Plus **BulkUpdate** method allow updating a related item with a "One to One" relation.
 
 ### Example
-Update an order and update the related invoice.
+Update an order and the related invoice.
 ```csharp
 connection.BulkUpdate(order, order => order.Invoice);
 ```
 
-Update a list of orders and update the related invoice for every order.
+Update a list of orders and the related invoice to every order.
 ```csharp
 connection.BulkUpdate(orders, order => order.Invoice);
 ```
 
-## Dapper - Bulk Update and One to Many Relation
-The Dapper **BulkUpdate** method allow to update related item with an one to many relation.
+## Dapper Plus - Bulk Update with "One to Many" Relation
+The Dapper Plus **BulkUpdate** method allow updating related items with a "One to Many" relation.
 
 ### Example
-Update an order and update all related order items.
+Update an order and all related items.
 ```csharp
 connection.BulkUpdate(order, order => order.Items);
 ```
 
-Update a list of orders and update all related order items for every order.
+Update a list of orders and all related items to every order.
 ```csharp
 connection.BulkUpdate(orders, order => order.Items);
 ```
 
-## Dapper - Bulk Update and Mixed Relation
-The Dapper **BulkUpdate** method allow to update related item with any kind of relation.
+## Dapper Plus - Bulk Update with "Mixed" Relation
+The Dapper Plus **BulkUpdate** method allow updating related item(s) with any relation.
 
 ### Example
-Update an order, update all related order items and update the related invoice.
+Update an order, all related items, and the related invoice.
 ```csharp
 connection.BulkUpdate(order, order => order.Items, order => order.Invoice);
 ```
 
-Update a list of orders, update all related order items and update the related invoice for every order.
+Update a list of orders, all related items to every order, and the related invoice to every order.
 ```csharp
 connection.BulkUpdate(orders, order => order.Items, order => order.Invoice);
 ```
 
-## Dapper - Bulk Update Chaining
-The Dapper **BulkUpdate** method allow to chain multiple bulk operations method.
+## Dapper Plus - Bulk Update Chain Action
+The Dapper Plus **BulkUpdate** method allow chaining multiple bulk action methods.
 
 ### Example
-Update an order and update all related order items. Update an invoice and update all related invoice items.
+Update an order and all related items. Update an invoice and all related invoice items.
 ```csharp
 connection.BulkUpdate(order, order => order.Items)
           .BulkUpdate(invoice, invoice => invoice.Items);
 ```
 
-Update a list of orders and update all related order items for every order. Update a list of invoices and update all related invoice items for every invoice.
+Update a list of orders and all related items to every order. Update a list of invoices and all related items to every invoice.
 ```csharp
 connection.BulkUpdate(orders, order => order.Items)
           .BulkUpdate(invoices, invoice => invoice.Items);
