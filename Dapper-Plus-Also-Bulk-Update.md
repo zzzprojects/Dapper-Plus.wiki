@@ -46,7 +46,7 @@ connection.BulkUpdate(order)
           .AlsoBulkUpdate(order => order.Items, order => order.Invoice);
 ```
 
-Update a list of orders, also all related items and also the related invoice for every order.
+Update a list of orders, also all related items to every order and also the related invoice to every order.
 ```csharp
 connection.BulkUpdate(orders)
           .AlsoBulkUpdate(order => order.Items, order => order.Invoice);
