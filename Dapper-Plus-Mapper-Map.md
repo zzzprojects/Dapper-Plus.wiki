@@ -5,7 +5,7 @@ Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the stor
 | Name     | Description |
 | :------- | :---------- |
 | Identity | Sets column(s) which the database generates value. The value is outputted from the destination table (insert and merge action). |
-| Ignore   | Sets column(s) to ignore when using auto mapping. |
+| Ignore   | Sets column(s) to ignore. |
 | Key      | Sets column(s) to use for Primary Key (update, delete, and merge action). |
 | Map      | Sets column(s) to input to the destination table. |
 | Output   | Sets column(s) to output from the destination table (insert, update, and merge action). |
@@ -27,7 +27,7 @@ connection.BulkInsert(orders);
 ```
 
 ## Dapper Plus - Mapper - Ignore
-Sets column(s) to ignore when using auto mapping.
+Sets column(s) to ignore.
 
 ### Example
 Ignore single column
