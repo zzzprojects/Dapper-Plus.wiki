@@ -77,13 +77,13 @@ connection.BulkInsert(orders);
 Sets column(s) to output from the destination table (insert, update, and merge action).
 
 ### Example
-Single Column
+Output single column
 ```csharp
 DapperPlusManager.Entity<Order>()
                  .Output(order => order.Column1);
 ```
 
-Many Column
+Output many columns
 ```csharp
 DapperPlusManager.Entity<Order>()
                  .Output(order => new { order.Column1, order.Column2, order.Column3 });
