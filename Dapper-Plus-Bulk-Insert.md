@@ -48,12 +48,12 @@ connection.BulkInsert(orders, order => order.Invoice);
 The Dapper **BulkInsert** method allow inserting related items with a "One to Many" relation.
 
 ### Example
-Insert an order and all related order items.
+Insert an order and all related items.
 ```csharp
 connection.BulkInsert(order, order => order.Items);
 ```
 
-Insert a list of orders and all related order items to every order.
+Insert a list of orders and all related items to every order.
 ```csharp
 connection.BulkInsert(orders, order => order.Items);
 ```
@@ -67,7 +67,7 @@ Insert an order, all related order items, and the related invoice.
 connection.BulkInsert(order, order => order.Items, order => order.Invoice);
 ```
 
-Insert a list of orders, all related order items to every order, and the related invoice to every order.
+Insert a list of orders, all related items to every order, and the related invoice to every order.
 ```csharp
 connection.BulkInsert(orders, order => order.Items, order => order.Invoice);
 ```
@@ -76,13 +76,13 @@ connection.BulkInsert(orders, order => order.Items, order => order.Invoice);
 The Dapper **BulkInsert** method allow chaining multiple bulk action methods.
 
 ### Example
-Insert an order and all related order items. Insert an invoice and all related invoice items.
+Insert an order and all related items. Insert an invoice and all related invoice items.
 ```csharp
 connection.BulkInsert(order, order => order.Items)
           .BulkInsert(invoice, invoice => invoice.Items);
 ```
 
-Insert a list of orders and all related order items to every order. Insert a list of invoices and all related invoice items to every invoice.
+Insert a list of orders and all related items to every order. Insert a list of invoices and all related items to every invoice.
 ```csharp
 connection.BulkInsert(orders, order => order.Items)
           .BulkInsert(invoices, invoice => invoice.Items);
