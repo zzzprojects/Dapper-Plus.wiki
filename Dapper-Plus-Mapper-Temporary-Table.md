@@ -6,7 +6,7 @@ Dapper Plus **Mapper** allow configuring temporary table options.
 | :---------------------------- | :-----------|
 | TemporaryTableBatchByTable    | Sets the number of batches a temporary table can hold. |
 | TemporaryTableInsertBatchSize | Sets the batch size for inserting in the temporary table. |
-| TemporaryTableMinRecord       | Sets the minimum number of records for using the temporary table strategy. |
+| TemporaryTableMinRecord       | Sets the minimum number of records before using the temporary table strategy. |
 | TemporaryTableSchemaName      | Sets the temporary table schema name to use. |
 
 ## TemporaryTableBatchByTable
@@ -42,7 +42,7 @@ DapperPlusManager.Entity<Order>().TemporaryTableInsertBatchSize(50000);
 ```
 
 ## TemporaryTableMinRecord
-Sets the minimum number of records for using the temporary table strategy.
+Sets the minimum number of records before using the temporary table strategy.
 
 ### Example
 Configure the entity order to use the temporary table only when inserting 50 or more entities
