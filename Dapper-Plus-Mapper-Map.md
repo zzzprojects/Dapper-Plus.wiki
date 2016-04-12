@@ -58,7 +58,7 @@ DapperPlusManager.Entity<Order>()
 Sets column(s) to input to the destination table.
 
 ### Example
-Map with anonymous type
+Map with anonymous type. Set the property name only if different from the database.
 
 ```csharp
 DapperPlusManager.Entity<Order>()
