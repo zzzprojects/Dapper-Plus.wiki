@@ -15,7 +15,7 @@ connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(order => order.Invoice);
 ```
 
-Insert a list of orders and then insert the related invoice for every order.
+Insert a list of orders and then insert the related invoice to every order.
 ```csharp
 connection.BulkInsert(orderTransaction)
           .ThenBulkInsert(transaction => transaction.orders)
