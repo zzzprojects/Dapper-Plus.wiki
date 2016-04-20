@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 The Dapper Plus **AlsoBulkUpdate** method allow to **UPDATE** entities in a database table or a view using a lambda expression.
 
 The lambda expression use the entity or the IEnumerable&lt;TEntity&gt; from the last **Bulk[Action]** or **ThenBulk[Action]** chained method. (The action can be an insert, update, delete or merge operation).
