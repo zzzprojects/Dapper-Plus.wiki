@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 The Dapper Plus **BulkDelete** method allow to **DELETE** entities in a database table or a view.
 
 ## Dapper Plus - Bulk Delete Entity
