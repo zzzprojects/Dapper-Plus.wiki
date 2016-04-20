@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 Dapper Plus **Mapper** method allow configuring transient options.
 
 | Name          | Description |
