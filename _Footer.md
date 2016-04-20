@@ -6,7 +6,7 @@
 
 **Bulk Operations**
 - [Bulk Operations](http://bulk-operations.net/)
-- [Dapper Plus](https://github.com/zzzprojects/Dapper-Plus/)
+- [Dapper Plus](http://dapper-plus.net/)
 
 **Expression Evaluator**
 - [Eval-SQL.NET](http://eval-sql.net/)
