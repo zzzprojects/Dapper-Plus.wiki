@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 Dapper Plus **Mapper** allow to configure SqlServer options.
 
 | Name               | Description |
