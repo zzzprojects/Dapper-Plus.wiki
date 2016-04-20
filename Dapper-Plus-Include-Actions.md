@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 The Dapper Plus **Include** method allow resolving issues with multiple "ThenBulk[Action]" method.
 
 ### Example
