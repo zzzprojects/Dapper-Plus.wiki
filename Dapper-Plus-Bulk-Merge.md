@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 The Dapper Plus **BulkMerge** method allow to **MERGE** entities in a database table or a view.
 
 ## Dapper Plus - Bulk Merge Entity
