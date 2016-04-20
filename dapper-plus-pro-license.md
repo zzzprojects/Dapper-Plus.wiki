@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 ## Dapper Plus - PRO License
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
 
