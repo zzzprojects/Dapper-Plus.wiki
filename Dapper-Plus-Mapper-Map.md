@@ -1,5 +1,3 @@
-**_Library Under Construction (Available at the end of April)_**
-
 Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the storage model (Database).
 
 | Name     | Description |
