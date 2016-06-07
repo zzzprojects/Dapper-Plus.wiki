@@ -20,4 +20,4 @@ DapperPlusManager.AddLicense(licenseName, licenseKey);
 - **WinForm App:** Use the main thread method to activate your license.
 - **Win Service:** Use the OnStart method to activate your license
 
-> The AddLicense must always be set before the first call to the library. Otherwise, the monthly trial will start..
+> The AddLicense must always be set before the first call to the library. Otherwise, the monthly trial will start.
