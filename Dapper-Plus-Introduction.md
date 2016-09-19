@@ -67,5 +67,5 @@ All major database provider are supported or under development.
 - SQL Compact
 - SQLite
 - MySQL
-- PostgreSQL _(Under Development)_
-- Oracle _(Under Development)_
+- PostgreSQL
+- Oracle
