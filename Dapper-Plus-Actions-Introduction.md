@@ -60,7 +60,7 @@ connection.BulkInsert(orders)
                          .ThenInsert(Invoice => invoice.Items));	
 ```
 
-### Transaction
+## Transaction
 All Dapper Plus extension methods are also available on the `IDbTransaction` interface
 ```csharp
 transaction.BulkInsert(orders)
