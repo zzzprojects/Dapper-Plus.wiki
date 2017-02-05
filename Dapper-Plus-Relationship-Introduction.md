@@ -37,7 +37,7 @@ public class Right
 #### Example
 ```csharp
 // MAP
-DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+DapperPlusManager.Entity<Left>().Table("Left")
     .Identity(x => x.ID)
     .Ignore(x => x.Rights)
     .AfterAction((kind, x) =>
@@ -59,7 +59,7 @@ connection.BulkInsert(lefts)
 #### Example
 ```csharp
 // MAP
-DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+DapperPlusManager.Entity<Left>().Table("Left")
     .Identity(x => x.ID)
     .Ignore(x => x.Rights);
 
@@ -98,7 +98,7 @@ public class Right
 #### Example
 ```csharp
 // MAP
-DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+DapperPlusManager.Entity<Left>().Table("Left")
     .Identity(x => x.ID)
     .Ignore(x => x.Rights)
     .AfterAction((kind, x) =>
@@ -126,7 +126,7 @@ connection.BulkInsert(lefts)
 #### Example
 ```csharp
 // MAP
-DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+DapperPlusManager.Entity<Left>().Table("Left")
     .Identity(x => x.ID)
     .Ignore(x => x.Rights);
 
