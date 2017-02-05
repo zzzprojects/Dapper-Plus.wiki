@@ -1,9 +1,9 @@
 In our example, you often see us chaining multiples action without specifying the relation parent/child:
 ```csharp
-connection.BulkInsert(order, order => order.Invoice);
+connection.BulkInsert(lefts, left => left.Rights);
 
-connection.BulkInsert(orderTransaction)
-          .ThenBulkInsert(transaction => transaction.order);
+connection.BulkInsert(lefts)
+          .ThenBulkInsert(left => left.Rights);
 ```
 
 There is two type of relation to handle
