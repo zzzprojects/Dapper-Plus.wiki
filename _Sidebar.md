@@ -29,7 +29,10 @@
    - [SQL Server][dapper_plus_mapper_sql_server]
    - [Temporary Table][dapper_plus_mapper_temporary_table]
    - [Transient Error][dapper_plus_mapper_transient_error]
- 
+
+**Dapper Plus - Relationship**
+- [Introduction][dapper_plus_relationship_introduction]
+
 **Dapper Plus - Manager**
 - [Entity][dapper_plus_manager_entity]
 - [MapperFactory][dapper_plus_manager_mapperfactory]
@@ -37,7 +40,7 @@
 [PRO License][dapper_plus_pro_license]
 
 
-   
+
 [dapper_plus_introduction]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-introduction
 
 [dapper_plus_actions_introduction]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-actions-introduction
@@ -69,6 +72,8 @@
 [dapper_plus_mapper_sql_server]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-sql-server
 [dapper_plus_mapper_temporary_table]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-temporary-table
 [dapper_plus_mapper_transient_error]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-transient-error
+
+[dapper_plus_relationship_introduction]: https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-relationship-introduction
 
 [dapper_plus_manager_entity]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-manager-entity
 [dapper_plus_manager_mapperfactory]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-manager-mapper-factory
