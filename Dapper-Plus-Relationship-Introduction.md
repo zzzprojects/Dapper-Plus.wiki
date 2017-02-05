@@ -72,7 +72,7 @@ connection.BulkInsert(lefts)
 ```
 
 ## Navigation Property
-A navigation property happen when the child have a reference to the parent.
+A navigation property happen when the child has a reference to the parent.
 
 ### Example
 ```csharp
