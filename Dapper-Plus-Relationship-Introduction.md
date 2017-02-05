@@ -33,6 +33,7 @@ public class Right
 ```
 
 ### With AfterAction Event
+After an insert or merge happen on the parent, we assign the "LeftID" value of the child using the value generated "ID" from the parent.
 
 #### Example
 ```csharp
@@ -56,6 +57,8 @@ connection.BulkInsert(lefts)
 ```
 
 ### With ThenForEach Method
+After an insert or merge happen on the parent, we assign the "LeftID" value of the child using the value generated "ID" from the parent.
+
 #### Example
 ```csharp
 // MAP
@@ -94,6 +97,7 @@ public class Right
 ```
 
 ### With AfterAction Event
+After the action happens, we assign the Left navigation property with the parent.
 
 #### Example
 ```csharp
@@ -123,6 +127,8 @@ connection.BulkInsert(lefts)
 ```
 
 ### With ThenForEach Method
+After the action happens, we assign the Left navigation property with the parent.
+
 #### Example
 ```csharp
 // MAP
