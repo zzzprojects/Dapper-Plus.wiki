@@ -57,4 +57,15 @@ connection.BulkInsert(lefts)
 ### With ThenForEach Method
 #### Example
 ```csharp
+// MAP
+DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+    .Identity(x => x.ID)
+    .Ignore(x => x.Rights);
+
+DapperPlusManager.Entity<Right>().Table("Right");
+
+// Execute
+connection.BulkInsert(lefts)
+          .ThenForEach(x => x.Rights.ForEach(y => y.LeftID = x.ID))
+          .ThenBulkInsert(x => x.Rights);
 ```
