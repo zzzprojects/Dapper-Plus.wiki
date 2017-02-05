@@ -40,11 +40,11 @@ public class Right
 DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
     .Identity(x => x.ID)
     .Ignore(x => x.Rights)
-    .AfterAction((kind, left1) =>
+    .AfterAction((kind, x) =>
     {
         if (kind == DapperPlusActionKind.Insert || kind == DapperPlusActionKind.Merge)
         {
-            left1.Rights.ForEach(y => y.LeftID = left1.ID);
+            x.Rights.ForEach(y => y.LeftID = x.ID);
         }
     });
 
@@ -101,11 +101,11 @@ public class Right
 DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
     .Identity(x => x.ID)
     .Ignore(x => x.Rights)
-    .AfterAction((kind, left1) =>
+    .AfterAction((kind, x) =>
     {
         if (kind == DapperPlusActionKind.Insert || kind == DapperPlusActionKind.Merge)
         {
-            left1.Rights.ForEach(y => y.LeftID = left1.ID);
+            x.Rights.ForEach(y => y.Left = x);
         }
     });
 
@@ -128,6 +128,6 @@ DapperPlusManager.Entity<Right>().Table("Right");
 
 // EXECUTE
 connection.BulkInsert(lefts)
-          .ThenForEach(x => x.Rights.ForEach(y => y.LeftID = x.ID))
+          .ThenForEach(x => x.Rights.ForEach(y => y.Left = x))
           .ThenBulkInsert(x => x.Rights);
 ```
