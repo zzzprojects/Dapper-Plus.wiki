@@ -1,1 +1,11 @@
-_This configuration options is not available yet_
+## InsertIfNotExists
+Insert entities only no entities with the same key already exists in the destination.
+
+### Example
+
+```csharp
+DapperPlusManager.Entity<Order>()
+                 .InsertIfNotExists();
+
+connection.BulkInsert(orders);
+```
