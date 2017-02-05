@@ -1,4 +1,4 @@
-In our example, you often see us chaining multiples action without specifying the relation parent/child:
+In our example, you often see us chaining multiples action without specifying the relation parent/child even when the parent use an auto-generated identity value.
 ```csharp
 connection.BulkInsert(lefts, left => left.Rights);
 
@@ -6,12 +6,12 @@ connection.BulkInsert(lefts)
           .ThenBulkInsert(left => left.Rights);
 ```
 
-There is two type of relation to handle
+In this article, you will learn how to handle this kind of relation:
 - Foreign Key Property
 - Navigation Property
 
 ## Foreign Key Property
-A foreign key property happen when the child entities have .
+A foreign key property happens when the child entity duplicates the value of the parent.
 
 ### Example
 ```csharp
