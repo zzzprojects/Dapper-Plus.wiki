@@ -109,7 +109,13 @@ DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
         }
     });
 
-DapperPlusManager.Entity<Right>().Table("Right");
+DapperPlusManager.Entity<Right>().Table("Right")
+    .Map(x => new
+    {
+        x.ID,
+        LeftID = x.Left.ID,
+        x.IntColumn
+    });
 
 // EXECUTE
 connection.BulkInsert(lefts)
@@ -124,7 +130,13 @@ DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
     .Identity(x => x.ID)
     .Ignore(x => x.Rights);
 
-DapperPlusManager.Entity<Right>().Table("Right");
+DapperPlusManager.Entity<Right>().Table("Right")
+    .Map(x => new
+    {
+        x.ID,
+        LeftID = x.Left.ID,
+        x.IntColumn
+    });
 
 // EXECUTE
 connection.BulkInsert(lefts)
