@@ -7,8 +7,8 @@ connection.BulkInsert(lefts)
 ```
 
 In this article, you will learn how to handle this kind of relation:
-- Foreign Key Property
-- Navigation Property
+- [Foreign Key Property](#foreign-key-property)
+- [Navigation Property](#navigation-property)
 
 ## Foreign Key Property
 A foreign key property happens when the child entity duplicates the value of the parent.
