@@ -35,6 +35,23 @@ public class Right
 
 #### Example
 ```csharp
+// MAP
+DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
+    .Identity(x => x.ID)
+    .Ignore(x => x.Rights)
+    .AfterAction((kind, left1) =>
+    {
+        if (kind == DapperPlusActionKind.Insert || kind == DapperPlusActionKind.Merge)
+        {
+            left1.Rights.ForEach(y => y.LeftID = left1.ID);
+        }
+    });
+
+DapperPlusManager.Entity<Right>().Table("Right");
+
+// Execute
+connection.BulkInsert(lefts)
+          .ThenBulkInsert(left => left.Rights);
 ```
 
 ### With ThenForEach Method
