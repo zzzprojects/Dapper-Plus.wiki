@@ -49,7 +49,7 @@ DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
 
 DapperPlusManager.Entity<Right>().Table("Right");
 
-// Execute
+// EXECUTE
 connection.BulkInsert(lefts)
           .ThenBulkInsert(left => left.Rights);
 ```
@@ -64,7 +64,7 @@ DapperPlusManager.Entity<Left>().Table("Left").InsertIfNotExists()
 
 DapperPlusManager.Entity<Right>().Table("Right");
 
-// Execute
+// EXECUTE
 connection.BulkInsert(lefts)
           .ThenForEach(x => x.Rights.ForEach(y => y.LeftID = x.ID))
           .ThenBulkInsert(x => x.Rights);
