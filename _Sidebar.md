@@ -19,6 +19,7 @@
    - [Then Bulk Merge][dapper_plus_then_bulk_merge]
 - [Include Actions][dapper_plus_include_actions]
 - [Transaction][dapper_plus_transaction]
+- [DataTable][dapper_plus_datatable]
 
 **Dapper Plus - Mapper**
 - [Introduction][dapper_plus_mapper_introduction]
@@ -63,6 +64,7 @@
 [dapper_plus_include_actions]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-include-actions
 
 [dapper_plus_transaction]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-transaction
+[dapper_plus_datatable]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-datatable
 
 [dapper_plus_mapper_introduction]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-introduction
 [dapper_plus_mapper_map]:https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-map
