@@ -42,3 +42,23 @@ Another way to check if your license is valid is simply adding an invalid licens
 The following error should be raised:
 
 > ERROR_001: The provided license key is invalid or trial period is expired. Please buy a product license or go to http://www.zzzprojects.com and download the latest trial version. License Count: 1
+
+## How can I check if my license is valid?
+
+The validate method allow you to know whether your license is valid or not.
+
+```csharp
+// CHECK for default provider (SQL Server)
+string licenseErrorMessage;
+if (!Z.Dapper.Plus.DapperPlusManager.ValidateLicense(out licenseErrorMessage))
+{
+    throw new Exception(licenseErrorMessage);
+}
+
+// CHECK for a specific provider
+string licenseErrorMessage;
+if (!Z.Dapper.Plus.DapperPlusManager.ValidateLicense(out licenseErrorMessage, ProviderType.MySql))
+{
+   throw new Exception(licenseErrorMessage);
+}
+```
