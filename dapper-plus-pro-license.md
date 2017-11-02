@@ -8,8 +8,8 @@ The license name and key can be directly be added in the app.config or web.confi
 
 ```csharp
 <appSettings>
-	<add key="Z_BulkOperations_LicenseName" value="[licenseName]"/>
-	<add key="Z_BulkOperations_LicenseKey" value="[licenseKey]"/>
+	<add key="Z_Dapper_Plus_LicenseName" value="[licenseName]"/>
+	<add key="Z_Dapper_Plus_LicenseKey" value="[licenseKey]"/>
 </appSettings>
 ```
 
