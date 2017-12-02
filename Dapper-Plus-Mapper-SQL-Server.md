@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/sql-server-options)
 
 Dapper Plus **Mapper** allow to configure SqlServer options.
 
