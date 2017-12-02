@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 Adds or updates the mapper associated with the type and mapping key.
 
 ## Entity
