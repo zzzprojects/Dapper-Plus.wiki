@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/batch-options)
 
 Dapper Plus **Mapper** allow configuring batch options.
 
