@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 Dapper Plus can also perform operation on DataTable
 
 ### Example
