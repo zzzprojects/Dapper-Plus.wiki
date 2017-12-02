@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/bulk-insert)
+
 The Dapper Plus **BulkInsert** method allow to **INSERT** entities in a database table or a view.
 
 ## Dapper Plus - Bulk Insert Entity
