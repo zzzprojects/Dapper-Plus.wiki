@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/mapper-factory)
 
 Sets the **mapper factory** to use to create a new Mapper.
 
