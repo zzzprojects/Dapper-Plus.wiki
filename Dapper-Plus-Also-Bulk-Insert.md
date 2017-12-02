@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/also-bulk-insert)
 
 The Dapper Plus **AlsoBulkInsert** method allow to **INSERT** entities in a database table or a view using a lambda expression.
 
