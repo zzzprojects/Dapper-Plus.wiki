@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 ## InsertIfNotExists
 Insert entities only no entities with the same key already exists in the destination.
 
