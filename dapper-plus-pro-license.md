@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/licensing)
 
 ## Dapper Plus - PRO License
 Every month, a new monthly trial of the PRO Version is available to let you evaluate all its features without limitations.
