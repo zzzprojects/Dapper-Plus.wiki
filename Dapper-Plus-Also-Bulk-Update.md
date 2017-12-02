@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/also-bulk-update)
 
 The Dapper Plus **AlsoBulkUpdate** method allow to **UPDATE** entities in a database table or a view using a lambda expression.
 
