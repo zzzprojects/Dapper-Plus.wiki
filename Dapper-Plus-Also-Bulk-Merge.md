@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/also-bulk-merge)
 
 The Dapper Plus **AlsoBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
 
