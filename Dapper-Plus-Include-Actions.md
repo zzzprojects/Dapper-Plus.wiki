@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 The Dapper Plus **Include** method allow resolving issues with multiple "ThenBulk[Action]" method.
 
 ### Example
