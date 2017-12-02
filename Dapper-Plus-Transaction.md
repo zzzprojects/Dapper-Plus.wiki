@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/transaction)
 
 All Dapper Plus extension methods are also available on the `IDbTransaction` interface
 
