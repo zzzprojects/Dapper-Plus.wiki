@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/temporary-table-options)
 
 Dapper Plus **Mapper** allow configuring temporary table options.
 
