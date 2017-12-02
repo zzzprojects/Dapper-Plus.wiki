@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/entity)
 
 Adds or updates the mapper associated with the type and mapping key.
 
