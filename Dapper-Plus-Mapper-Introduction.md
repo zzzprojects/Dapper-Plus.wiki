@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 Dapper Plus Mapper allow to map the conceptual model (Entity) with the storage model (Database) and configure options to perform Bulk Actions.
 
 - [Map](https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-mapper-map)
