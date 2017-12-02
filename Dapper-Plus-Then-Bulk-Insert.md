@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/then-bulk-insert)
 
 The Dapper Plus **ThenBulkInsert** method allow to **INSERT** entities in a database table or a view using a lambda expression.
 
