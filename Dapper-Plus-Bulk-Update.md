@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/bulk-update)
+
 The Dapper Plus **BulkUpdate** method allow to **UPDATE** entities in a database table or a view.
 
 ## Dapper Plus - Bulk Update Entity
