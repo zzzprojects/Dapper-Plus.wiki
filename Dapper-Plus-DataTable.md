@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/data-table)
 
 Dapper Plus can also perform operation on DataTable
 
