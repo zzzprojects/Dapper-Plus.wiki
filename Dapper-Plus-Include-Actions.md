@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/include-actions)
 
 The Dapper Plus **Include** method allow resolving issues with multiple "ThenBulk[Action]" method.
 
