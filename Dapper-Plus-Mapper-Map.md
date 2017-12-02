@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/map)
 
 Dapper Plus **Mapper** allow mapping the conceptual model (Entity) with the storage model (Database).
 
