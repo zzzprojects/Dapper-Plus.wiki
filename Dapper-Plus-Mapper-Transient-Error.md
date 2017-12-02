@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/transient-error-options)
 
 Dapper Plus **Mapper** method allow configuring transient options.
 
