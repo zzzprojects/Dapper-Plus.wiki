@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/then-bulk-merge)
 
 The Dapper Plus **ThenBulkMerge** method allow to **MERGE** entities in a database table or a view using a lambda expression.
 
