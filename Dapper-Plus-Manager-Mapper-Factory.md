@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 Sets the **mapper factory** to use to create a new Mapper.
 
 Existing Mapper instance is not affected by the change from mapper factory.
