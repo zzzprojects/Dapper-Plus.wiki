@@ -1,4 +1,4 @@
-# Documentation moved [here](http://dapper-plus.net/tutorials)
+# Documentation moved [here](http://dapper-plus.net/also-bulk-delete)
 
 The Dapper Plus **AlsoBulkDelete** method allow to **DELETE** entities in a database table or a view using a lambda expression.
 
