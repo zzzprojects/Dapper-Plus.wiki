@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/tutorials)
+
 Dapper Plus **Mapper** method allow configuring transient options.
 
 | Name          | Description |
