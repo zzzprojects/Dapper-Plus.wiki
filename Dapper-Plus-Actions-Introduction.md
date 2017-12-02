@@ -1,3 +1,5 @@
+# Documentation moved [here](http://dapper-plus.net/dapper-plus-actions)
+
 ## Bulk Actions
 The Dapper Plus Bulk[Action] method allow to [Action] entities in a database table or a view
 - [Bulk Insert](https://github.com/zzzprojects/Dapper-Plus/wiki/dapper-plus-bulk-insert)
